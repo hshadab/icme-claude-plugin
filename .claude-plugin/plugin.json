@@ -1,0 +1,8 @@
+{
+  "name": "icme",
+  "description": "Cryptographic guardrails for AI agents using ICME's formal verification platform. Integrate jailbreak-proof policy enforcement and create verified guardrail policies with cryptographic proofs. Use when building agents that need safety, compliance, or action verification.",
+  "author": {
+    "name": "ICME Labs",
+    "email": "support@icme.io"
+  }
+}
